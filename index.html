@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | [Challenge Name Here]</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body class="boo">
+    <div class="cont">
+      <div class="left">
+        <div class="barrow"></div>
+        <div class="phone">
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: start;
+              gap: 2px;
+              padding: 2px;
+              border-radius: 10px;
+              padding-left: 4px;
+            "
+            class="header"
+          >
+            <p style="font-size: 7px; color: white"><</p>
+            <img
+              style="width: 10px; height: 10px; border-radius: 50%"
+              src="images/avatar.jpg"
+              alt=""
+            />
+            <p style="font-size: 7px; color: white">samuel green</p>
+          </div>
+          <div style="margin-top: 5px" class="l-m">
+            <p style="font-size: 3px">
+              That sounds great. I’d be <br />
+              happy with that.
+            </p>
+          </div>
+          <div class="l-m">
+            <p style="font-size: 3px">
+              Could you send over some <br />
+              pictures of your dog, please?
+            </p>
+          </div>
+          <div style="display: flex; gap: 2px; margin-left: 50px" class="">
+            <img
+              style="width: 15px; height: 15px; border-radius: 20%"
+              src="images/dog-image-1.jpg"
+              alt=""
+            />
+            <img
+              style="width: 15px; height: 15px; border-radius: 20%"
+              src="images/dog-image-2.jpg"
+              alt=""
+            />
+            <img
+              style="width: 15px; height: 15px; border-radius: 20%"
+              src="images/dog-image-3.jpg"
+              alt=""
+            />
+          </div>
+
+          <div class="r-m">
+            <p style="font-size: 3px">
+              Here are a few pictures. She’s <br />
+              a happy girl!
+            </p>
+          </div>
+          <div class="t-m">
+            <p style="font-size: 3px">Can you make it?</p>
+          </div>
+          <div class="ll-m">
+            <p style="font-size: 3px">
+              She looks so happy! The time <br />
+              we discussed works. How <br />
+              long shall I take her out for?
+            </p>
+          </div>
+          <img
+            style="
+              width: 70px;
+              height: 15px;
+              border-radius: 5px;
+              margin-top: 5px;
+            "
+            src="voice.png"
+            alt=""
+          />
+          <img
+            style="width: 70px; height: 15px; border-radius: 5px"
+            src="voice.png"
+            alt=""
+          />
+          <input
+            style="
+              width: 100%;
+              height: 15px;
+              border-radius: 20px;
+              display: flex;
+              align-items: center;
+              justify-self: start;
+              border: none;
+              font-size: 6px;
+              border: black 1px solid;
+            "
+            type="text"
+            placeholder="type a message"
+            name=""
+            id=""
+          />
+        </div>
+      </div>
+      <div class="right">
+        <div class="larrow"></div>
+        <div class="col">
+          <h3 style="margin: 0%">Simple booking</h3>
+          <p style="font-size: 12px">
+            Stay in touch with our dog walkers through the chat <br />
+            interface. This makes it easy to discuss arrangements and <br />
+            make bookings. Once the walk has been completed you can <br />
+            rate your walker and book again all through the chat.
+          </p>
+        </div>
+      </div>
+    </div>
+    <script>
+      let bo = document.querySelector(".boo");
+      bo.style.display = "flex";
+      bo.style.justifyContent = "center";
+      bo.style.alignItems = "center";
+      bo.style.height = "100vh";
+      bo.style.backgroundColor = "black";
+      let cont = document.querySelector(".cont");
+      cont.style.display = "flex";
+      cont.style.width = "800px";
+      cont.style.height = "400px";
+      cont.style.overflow = "hidden";
+      cont.style.backgroundColor = "white";
+      cont.style.position = "relative";
+      let left = document.querySelector(".left");
+      left.style.width = "50%";
+      left.style.height = "100%";
+      left.style.display = "flex";
+      let bar = document.querySelector(".barrow");
+      bar.style.width = "200px";
+      bar.style.height = "400px";
+      bar.style.border = "1px solid black";
+      bar.style.borderRadius = "100px";
+      bar.style.backgroundColor = "purple";
+      bar.style.position = "absolute";
+      bar.style.bottom = "100px";
+      bar.style.right = "650px";
+      let ph = document.querySelector(".phone");
+      ph.style.width = "100px";
+      ph.style.height = "205px";
+      ph.style.border = "1px solid black";
+      ph.style.backgroundColor = "white";
+      ph.style.borderRadius = "10px";
+      ph.style.position = "absolute";
+      ph.style.bottom = "100px";
+      ph.style.left = "100px";
+      ph.style.padding = "5px";
+      let hed = document.querySelector(".header");
+      hed.style.width = "100%";
+      hed.style.height = "20px";
+      hed.style.backgroundColor = "purple";
+      hed.style.display = "flex";
+      hed.style.alignItems = "center";
+      let ls = document.querySelectorAll(".l-m");
+      ls.forEach((item) => {
+        item.style.padding = "2px";
+        item.style.paddingLeft = "5px";
+        item.style.height = "15px";
+        item.style.width = "40px";
+        item.style.backgroundColor = "#FCE7F3";
+        item.style.borderRadius = "10px";
+        item.style.marginBottom = "5px";
+      });
+      let rs = document.querySelectorAll(".r-m");
+      rs.forEach((item) => {
+        item.style.padding = "1px";
+        item.style.display = "flex";
+        item.style.justifyContent = "center";
+        item.style.alignItems = "center";
+        item.style.height = "8px";
+        item.style.width = "40px";
+        item.style.borderRadius = "15px";
+        item.style.border = "1px solid black";
+        item.style.marginTop = "3px";
+        item.style.right = "5px";
+        item.style.position = "absolute";
+        item.style.marginBottom = "5px";
+      });
+      let ts = document.querySelectorAll(".t-m");
+      ts.forEach((item) => {
+        item.style.padding = "1px";
+        item.style.display = "flex";
+        item.style.justifyContent = "center";
+        item.style.alignItems = "center";
+        item.style.height = "8px";
+        item.style.width = "22px";
+        item.style.borderRadius = "15px";
+        item.style.border = "1px solid black";
+        item.style.marginTop = "18px";
+        item.style.right = "5px";
+        item.style.position = "absolute";
+        item.style.marginBottom = "5px";
+      });
+      let lls = document.querySelectorAll(".ll-m");
+      lls.forEach((item) => {
+        item.style.padding = "2px";
+        item.style.paddingLeft = "5px";
+        item.style.display = "flex";
+        item.style.justifyContent = "center";
+        item.style.alignItems = "center";
+        item.style.height = "20px";
+        item.style.width = "40px";
+        item.style.backgroundColor = "#FCE7F3";
+        item.style.borderRadius = "10px";
+        item.style.marginTop = "30px";
+      });
+      let rig = document.querySelector(".right");
+      left.style.width = "50%";
+      left.style.height = "100%";
+      left.style.display = "flex";
+      left.style.display = "flex";
+      let col = document.querySelector(".col");
+      col.style.display = "flex";
+      col.style.flexDirection = "column";
+      col.style.justifyContent = "start";
+      col.style.marginTop = "150px";
+      col.style.position = "relative";
+      col.style.zIndex = "10";
+      let lar = document.querySelector(".larrow");
+      lar.style.width = "200px";
+      lar.style.height = "400px";
+      lar.style.backgroundColor = "#F8C8DC";
+      lar.style.borderRadius = "100px";
+      lar.style.backgroundColor = "E4B7E8";
+      lar.style.position = "absolute";
+      lar.style.top = "100px";
+      lar.style.left = "600px";
+    </script>
+  </body>
+</html>
